@@ -2,9 +2,9 @@
   "byBrand": {
     "aquaguard": {
       "youtube": 94300,
-      "instagram": 196000,
+      "instagram": 199000,
       "engagementRate": 1.9,
-      "total": 290300,
+      "total": 293300,
       "growthSeries": [
         684.8,
         690,
@@ -17,10 +17,10 @@
       ]
     },
     "kent": {
-      "youtube": 51000,
-      "instagram": 165000,
+      "youtube": 51100,
+      "instagram": 166000,
       "engagementRate": 0.8,
-      "total": 216000,
+      "total": 217100,
       "growthSeries": [
         1139.3,
         1181.7,
@@ -94,32 +94,32 @@
   "_provenance": {
     "byBrand": {
       "aquaguard": {
-        "fetchedAt": "2026-11-23T15:40:59.483Z",
+        "fetchedAt": "2026-11-30T16:34:06.451Z",
         "youtube": "youtube-api",
         "instagram": "instagram-scrape"
       },
       "kent": {
-        "fetchedAt": "2026-11-23T15:40:59.483Z",
+        "fetchedAt": "2026-11-30T16:34:06.451Z",
         "youtube": "youtube-api",
         "instagram": "instagram-scrape"
       },
       "livpure": {
-        "fetchedAt": "2026-11-23T15:40:59.483Z",
+        "fetchedAt": "2026-11-30T16:34:06.451Z",
         "youtube": "youtube-api",
         "instagram": "instagram-scrape"
       },
       "pureit": {
-        "fetchedAt": "2026-11-23T15:40:59.483Z",
+        "fetchedAt": "2026-11-30T16:34:06.451Z",
         "youtube": "youtube-api",
         "instagram": "instagram-scrape"
       },
       "aosmith": {
-        "fetchedAt": "2026-11-23T15:40:59.483Z",
+        "fetchedAt": "2026-11-30T16:34:06.451Z",
         "youtube": "youtube-api",
         "instagram": "instagram-scrape"
       }
     },
     "source": "YouTube + Instagram",
-    "fetchedAt": "2026-11-23T15:40:59.483Z"
+    "fetchedAt": "2026-11-30T16:34:06.451Z"
   }
 }

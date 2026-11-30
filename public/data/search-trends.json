@@ -159,24 +159,29 @@
   "_provenance": {
     "byBrand": {
       "aquaguard": {
-        "source": "google-trends",
-        "fetchedAt": "2026-11-23T15:48:16.851Z"
+        "source": "last-good",
+        "fetchedAt": "2026-11-30T16:37:34.867Z",
+        "stale": true
       },
       "kent": {
-        "source": "google-trends",
-        "fetchedAt": "2026-11-23T15:48:16.851Z"
+        "source": "last-good",
+        "fetchedAt": "2026-11-30T16:37:34.867Z",
+        "stale": true
       },
       "livpure": {
-        "source": "google-trends",
-        "fetchedAt": "2026-11-23T15:48:16.851Z"
+        "source": "last-good",
+        "fetchedAt": "2026-11-30T16:37:34.867Z",
+        "stale": true
       },
       "pureit": {
-        "source": "google-trends",
-        "fetchedAt": "2026-11-23T15:48:16.851Z"
+        "source": "last-good",
+        "fetchedAt": "2026-11-30T16:37:34.867Z",
+        "stale": true
       },
       "aosmith": {
-        "source": "google-trends",
-        "fetchedAt": "2026-11-23T15:48:16.851Z"
+        "source": "last-good",
+        "fetchedAt": "2026-11-30T16:37:34.867Z",
+        "stale": true
       }
     },
     "source": "Google Trends (IN, 5y)",

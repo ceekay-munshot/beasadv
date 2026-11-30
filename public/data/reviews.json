@@ -1,13 +1,12 @@
 {
   "byBrand": {
     "aquaguard": {
-      "amazonCount": 10800,
+      "amazonCount": 10902,
       "flipkartCount": 9808,
-      "totalCount": 20608,
+      "totalCount": 20710,
       "avgRating": 4,
       "flagship": "Aquaguard Delight Aquasaver RO+UV+UF",
       "velocitySeries": [
-        7216,
         7442,
         7669,
         7895,
@@ -30,18 +29,18 @@
         19937,
         20246,
         20522,
-        20608
+        20608,
+        20710
       ],
       "quality": "estimated"
     },
     "kent": {
-      "amazonCount": 16048,
+      "amazonCount": 16083,
       "flipkartCount": 85804,
-      "totalCount": 101852,
+      "totalCount": 101887,
       "avgRating": 3.5,
       "flagship": "KENT Supreme Plus Neo RO Water Purifier | 2 Yrs Comprehensive Warranty* | No Service Cost for 2 Yrs | RO+UF+UV+Alk+Cu+TDS Control+UV In-Tank | 8L | 20LP/Hr | Ideal For Borewell/Tanker/Municipal Water",
       "velocitySeries": [
-        14529,
         14985,
         15440,
         15896,
@@ -64,18 +63,18 @@
         101461,
         101665,
         101828,
-        101852
+        101852,
+        101887
       ],
       "quality": "estimated"
     },
     "livpure": {
-      "amazonCount": 15346,
+      "amazonCount": 15420,
       "flipkartCount": 107254,
-      "totalCount": 122600,
-      "avgRating": 4.5,
+      "totalCount": 122674,
+      "avgRating": 4.6,
       "flagship": "Livpure GLO PRO++ RO+UV+UF | Water Purifier for Home - 7 L Storage | Free Standard Installation | Suitable for Borewell, Tanker, Municipal Water | Black",
       "velocitySeries": [
-        492,
         507,
         523,
         538,
@@ -98,18 +97,18 @@
         121942,
         122270,
         122550,
-        122600
+        122600,
+        122674
       ],
       "quality": "estimated"
     },
     "pureit": {
-      "amazonCount": 513,
+      "amazonCount": 515,
       "flipkartCount": 1403,
-      "totalCount": 1916,
+      "totalCount": 1918,
       "avgRating": 4.4,
       "flagship": "Pureit Revito Prime RO+MF+Mineral+UV in-Tank | 7 stage | 8L Capacity | Upto 70% Water Saving | Suitable for Borewell, Tanker & Municipal Water | DURAViva | Black",
       "velocitySeries": [
-        5494,
         5666,
         5839,
         6011,
@@ -132,18 +131,18 @@
         1904,
         1909,
         1914,
-        1916
+        1916,
+        1918
       ],
       "quality": "estimated"
     },
     "aosmith": {
-      "amazonCount": 513,
+      "amazonCount": 515,
       "flipkartCount": 2282,
-      "totalCount": 2795,
+      "totalCount": 2797,
       "avgRating": 4.1,
       "flagship": "AO Smith Z8 Instant Hot and Ambient Purifier",
       "velocitySeries": [
-        2397,
         2472,
         2547,
         2622,
@@ -166,13 +165,13 @@
         4407,
         4407,
         4407,
-        2795
+        2795,
+        2797
       ],
       "quality": "estimated"
     }
   },
   "velocityMonths": [
-    "Jan'26",
     "Feb'26",
     "Mar'26",
     "Apr'26",
@@ -195,32 +194,33 @@
     "Nov'26",
     "Nov'26",
     "Nov'26",
+    "Nov'26",
     "Nov'26"
   ],
   "_provenance": {
     "byBrand": {
       "aquaguard": {
         "source": "amazon",
-        "fetchedAt": "2026-11-23T15:41:09.040Z"
+        "fetchedAt": "2026-11-30T16:34:16.567Z"
       },
       "kent": {
         "source": "amazon",
-        "fetchedAt": "2026-11-23T15:41:09.040Z"
+        "fetchedAt": "2026-11-30T16:34:16.567Z"
       },
       "livpure": {
         "source": "amazon",
-        "fetchedAt": "2026-11-23T15:41:09.040Z"
+        "fetchedAt": "2026-11-30T16:34:16.567Z"
       },
       "pureit": {
         "source": "amazon",
-        "fetchedAt": "2026-11-23T15:41:09.040Z"
+        "fetchedAt": "2026-11-30T16:34:16.567Z"
       },
       "aosmith": {
         "source": "amazon",
-        "fetchedAt": "2026-11-23T15:41:09.040Z"
+        "fetchedAt": "2026-11-30T16:34:16.567Z"
       }
     },
     "source": "Amazon + Flipkart",
-    "fetchedAt": "2026-11-23T15:41:09.040Z"
+    "fetchedAt": "2026-11-30T16:34:16.567Z"
   }
 }
