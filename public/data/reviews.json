@@ -201,23 +201,28 @@
     "byBrand": {
       "aquaguard": {
         "source": "amazon",
-        "fetchedAt": "2026-11-30T16:34:16.567Z"
+        "fetchedAt": "2026-12-07T16:40:04.815Z",
+        "stale": true
       },
       "kent": {
         "source": "amazon",
-        "fetchedAt": "2026-11-30T16:34:16.567Z"
+        "fetchedAt": "2026-12-07T16:40:04.815Z",
+        "stale": true
       },
       "livpure": {
         "source": "amazon",
-        "fetchedAt": "2026-11-30T16:34:16.567Z"
+        "fetchedAt": "2026-12-07T16:40:04.815Z",
+        "stale": true
       },
       "pureit": {
         "source": "amazon",
-        "fetchedAt": "2026-11-30T16:34:16.567Z"
+        "fetchedAt": "2026-12-07T16:40:04.815Z",
+        "stale": true
       },
       "aosmith": {
         "source": "amazon",
-        "fetchedAt": "2026-11-30T16:34:16.567Z"
+        "fetchedAt": "2026-12-07T16:40:04.815Z",
+        "stale": true
       }
     },
     "source": "Amazon + Flipkart",
