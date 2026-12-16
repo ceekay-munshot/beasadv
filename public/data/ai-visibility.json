@@ -1,18 +1,20 @@
 {
   "platforms": [
-    "claude"
+    "claude",
+    "gemini"
   ],
   "platformLabels": {
-    "claude": "Claude"
+    "claude": "Claude",
+    "gemini": "Gemini"
   },
   "byBrand": {
     "aquaguard": {
       "overall": {
-        "visibilityPct": 87,
-        "shareOfVoice": 25.5,
+        "visibilityPct": 93,
+        "shareOfVoice": 22.7,
         "sentiment": {
-          "pos": 92,
-          "neu": 8,
+          "pos": 93,
+          "neu": 7,
           "neg": 0
         }
       },
@@ -25,21 +27,29 @@
             "neu": 8,
             "neg": 0
           }
+        },
+        "gemini": {
+          "visibilityPct": 100,
+          "shareOfVoice": 20.6,
+          "sentiment": {
+            "pos": 93,
+            "neu": 7,
+            "neg": 0
+          }
         }
       },
       "sampleGaps": [
-        "Best copper/mineral water purifier in India?",
         "Which water purifier brand should I avoid in India?"
       ],
       "quality": "measured"
     },
     "kent": {
       "overall": {
-        "visibilityPct": 87,
-        "shareOfVoice": 25.5,
+        "visibilityPct": 93,
+        "shareOfVoice": 22.7,
         "sentiment": {
-          "pos": 92,
-          "neu": 8,
+          "pos": 93,
+          "neu": 7,
           "neg": 0
         }
       },
@@ -52,22 +62,30 @@
             "neu": 8,
             "neg": 0
           }
+        },
+        "gemini": {
+          "visibilityPct": 100,
+          "shareOfVoice": 20.6,
+          "sentiment": {
+            "pos": 93,
+            "neu": 7,
+            "neg": 0
+          }
         }
       },
       "sampleGaps": [
-        "Best budget water purifier in India in 2026?",
         "Which water purifier brand should I avoid in India?"
       ],
       "quality": "measured"
     },
     "livpure": {
       "overall": {
-        "visibilityPct": 60,
-        "shareOfVoice": 17.6,
+        "visibilityPct": 76,
+        "shareOfVoice": 18.5,
         "sentiment": {
-          "pos": 89,
-          "neu": 0,
-          "neg": 11
+          "pos": 73,
+          "neu": 23,
+          "neg": 5
         }
       },
       "byPlatform": {
@@ -79,24 +97,30 @@
             "neu": 0,
             "neg": 11
           }
+        },
+        "gemini": {
+          "visibilityPct": 93,
+          "shareOfVoice": 19.1,
+          "sentiment": {
+            "pos": 62,
+            "neu": 38,
+            "neg": 0
+          }
         }
       },
       "sampleGaps": [
-        "Which water purifier brand has the best after-sales service in India?",
-        "Aquaguard vs Kent — which should I buy?",
-        "Most reliable water purifier for a family of four in India?",
-        "Best water purifier for borewell water in India?"
+        "Aquaguard vs Kent — which should I buy?"
       ],
       "quality": "measured"
     },
     "pureit": {
       "overall": {
-        "visibilityPct": 47,
-        "shareOfVoice": 13.7,
+        "visibilityPct": 72,
+        "shareOfVoice": 17.6,
         "sentiment": {
-          "pos": 86,
+          "pos": 95,
           "neu": 0,
-          "neg": 14
+          "neg": 5
         }
       },
       "byPlatform": {
@@ -108,24 +132,28 @@
             "neu": 0,
             "neg": 14
           }
+        },
+        "gemini": {
+          "visibilityPct": 100,
+          "shareOfVoice": 20.6,
+          "sentiment": {
+            "pos": 100,
+            "neu": 0,
+            "neg": 0
+          }
         }
       },
-      "sampleGaps": [
-        "Which RO water purifier is best for hard/high-TDS water in India?",
-        "Which water purifier brand has the best after-sales service in India?",
-        "Aquaguard vs Kent — which should I buy?",
-        "Most reliable water purifier for a family of four in India?"
-      ],
+      "sampleGaps": [],
       "quality": "measured"
     },
     "aosmith": {
       "overall": {
-        "visibilityPct": 60,
-        "shareOfVoice": 17.6,
+        "visibilityPct": 76,
+        "shareOfVoice": 18.5,
         "sentiment": {
-          "pos": 89,
-          "neu": 0,
-          "neg": 11
+          "pos": 86,
+          "neu": 5,
+          "neg": 9
         }
       },
       "byPlatform": {
@@ -137,22 +165,30 @@
             "neu": 0,
             "neg": 11
           }
+        },
+        "gemini": {
+          "visibilityPct": 93,
+          "shareOfVoice": 19.1,
+          "sentiment": {
+            "pos": 85,
+            "neu": 8,
+            "neg": 8
+          }
         }
       },
       "sampleGaps": [
-        "Best water purifier under ₹15,000 in India?",
-        "Aquaguard vs Kent — which should I buy?",
-        "Which water purifier brand is most trusted in India?",
-        "Best budget water purifier in India in 2026?"
+        "Best budget water purifier in India in 2026?",
+        "Which water purifier brand should I avoid in India?"
       ],
       "quality": "measured"
     }
   },
   "_provenance": {
-    "source": "claude",
-    "fetchedAt": "2026-11-15T13:01:46.278Z",
+    "source": "claude+gemini",
+    "fetchedAt": "2026-12-16T01:39:52.733Z",
     "platforms": [
-      "claude"
+      "claude",
+      "gemini"
     ]
   }
 }
